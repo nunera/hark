@@ -10,14 +10,14 @@ It only does English, and it only works on niri. I've tested it on one laptop: a
 
 Point your agent at this repo and have it read [`AGENTS.md`](AGENTS.md):
 
-> Set up hark on my machine from ~/Projects/hark. Read AGENTS.md first and follow it.
+> Set up hark on my machine with https://github.com/nunera/hark. Read AGENTS.md first and follow it.
 
 ## Install
 
-Add the input. Use the path to your clone, or the URL you cloned from:
+Add the input to your flake:
 
 ```nix
-inputs.hark.url = "git+file:///home/you/Projects/hark";
+inputs.hark.url = "github:nunera/hark";
 ```
 
 Then import one of the two modules and turn it on:

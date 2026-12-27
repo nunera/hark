@@ -22,10 +22,10 @@ ls /dev/accel /dev/dri
 ## 2. Install
 
 1. Read the user's NixOS config and any agent instructions in it. Note whether it uses Home Manager and where its niri config lives.
-2. Add the flake input. `HARK_URL` is this repo's remote (`git remote get-url origin`), or `git+file:///absolute/path/to/this/clone` if it has none:
+2. Add the flake input:
 
    ```nix
-   inputs.hark.url = "HARK_URL";
+   inputs.hark.url = "github:nunera/hark";
    ```
 
    Leave its nixpkgs pin alone at first: that is the tested combination. `inputs.hark.inputs.nixpkgs.follows = "nixpkgs"` saves disk once it works.
