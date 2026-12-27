@@ -1,0 +1,9 @@
+// Hold to talk. Needs `press`/`release` binds, which niri 26.04 does not have
+// yet; niri's main branch does. The release action always runs, so a dictation
+// cannot get stuck on. Merge into your existing `binds` block.
+binds {
+    Mod+BackSpace {
+        press { spawn "hark" "start"; }
+        release { spawn "hark" "stop"; }
+    }
+}

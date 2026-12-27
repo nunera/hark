@@ -1,0 +1,6 @@
+// Press to start, press again to stop. Works on released niri (26.04).
+// `repeat=false` matters: a repeating key would keep switching it on and off.
+// Merge into your existing `binds` block.
+binds {
+    Mod+BackSpace repeat=false { spawn "hark" "toggle"; }
+}
